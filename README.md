@@ -9,7 +9,7 @@
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Dizzy.png" alt="Globe with Meridians" width="30" height="30" /> About me:
 
-<p> 🍀I'm Trived, A Self-Taught Developer
+<p> 🍀I'm $\large\textup{{\color[rgb]{0.0, 0.0, 1.0}}{\color[rgb]{0.1, 0.0, 0.9}T}{\color[rgb]{0.2, 0.0, 0.8}r}{\color[rgb]{0.3, 0.0, 0.7}i}{\color[rgb]{0.4, 0.0, 0.6}v}{\color[rgb]{0.5, 0.0, 0.5}e}{\color[rgb]{0.6, 0.0, 0.4}d}{\color[rgb]{0.7, 0.0, 0.3}7}{\color[rgb]{0.8, 0.0, 0.2}}}$, A Self-Taught Developer
     <br>👀My journey into programming is lit ❤️‍🔥 by Seeing developers bring unique, beautiful and useful software to life, It became a desire for me to create impactful websites and apps of my own.
     <br>👨‍💻Currently, I have a bit of knowledge in Python, C, JavaScript... and I’m eager to explore others and more.
     <br>🏸Besides this in my free time, Indoor I enjoy watching and reading anime, manga, manhwa, manhua, Novels, Books. </p>

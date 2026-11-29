@@ -2,7 +2,7 @@
 
 # <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="Waving Hand" width="40" height="40" /> Welcome
 <a href="https://github.com/kawarimidoll/typograssy">
-    <img alt="typograssy" src="https://typograssy.deno.dev/api?text=%E3%83%88%E3%83%AA%E3%83%B4%E3%82%A7%E3%83%89%20-%20Trived--&&l0=none&l1=82d9d0&l2=027353&l3=038c4c&l4=01402e&bg=none&frame=none&speed=100&comment=" width="421.99"> 
+    <img alt="typograssy" src="https://typograssy.kawarimidoll.deno.net/api?text=%E3%83%88%E3%83%AA%E3%83%B4%E3%82%A7%E3%83%89%20-%20Trived--&&l0=none&l1=82d9d0&l2=027353&l3=038c4c&l4=01402e&bg=none&frame=none&speed=100&comment=" width="421.99"> 
 </a>
 
 </div>
